@@ -9,7 +9,7 @@
 Construction companies receive BOQ files daily via email in inconsistent formats (PDF tables, messy Excel sheets). This system ingests them, normalizes the data using AI, prices every line item, and returns a ready-to-send commercial BOQ — automatically.
 
 **Before:** 4–6 hours of manual copy-paste, pricing lookup, and report formatting per BOQ  
-**After:** ~45 minutes, fully automated, runs in the background
+**After:** 4-5 minutes, fully automated, runs in the background
 
 ---
 
